@@ -1,0 +1,1 @@
+{"boss_music": {"sounds": [{"name": "hollow:boss", "stream": true}]}, "menu_music": {"sounds": [{"name": "hollow:menu", "stream": true}]}, "vision_idle": {"sounds": [{"name": "hollow:vision_idle", "stream": true}]}, "glitch": {"sounds": [{"name": "hollow:glitch", "stream": true}]}, "hunter": {"sounds": [{"name": "hollow:hunter", "stream": true}]}}

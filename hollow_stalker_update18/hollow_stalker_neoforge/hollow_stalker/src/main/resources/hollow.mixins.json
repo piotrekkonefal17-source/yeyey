@@ -1,0 +1,1 @@
+{"required": true, "package": "com.hollow.mixin", "compatibilityLevel": "JAVA_21", "client": ["AbstractButtonMixin", "ClientLevelMixin"], "injectors": {"defaultRequire": 1}}
